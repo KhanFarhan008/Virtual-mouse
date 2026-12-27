@@ -28,7 +28,9 @@ src/hand_ctrl/
 2. Install your dependencies (opencv-python, mediapipe, pyautogui, etc.).
 
 3. Place the MediaPipe hand landmarker model file at:
-    models/hand_landmarker.task
+
+    **models/hand_landmarker.task**
+
     (Ignored by .gitignore due to file size.)
 
 ## Run
@@ -48,6 +50,6 @@ From the project root in PowerShell:
 
 ## Notes
 
-- **Currently parked at v0.1 as a working modular baseline.
+- Currently parked at v0.1 as a working modular baseline.
 
-- **Future ideas: index-only pointing to reduce hand fatigue, pyproject.toml for packaging, and a pinned requirements.txt.
+- Future ideas: index-only pointing to reduce hand fatigue, pyproject.toml for packaging, and a pinned requirements.txt.
